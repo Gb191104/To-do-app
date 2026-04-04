@@ -1,1 +1,68 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    background-color: #1a1a2e;
+}
+h1{
+    color: white;
+}
+input{
+    padding: 12px 15px;
+    text-align: center;
+    background-color:rgba(255, 255, 255,0.05);
+    color:#ffffff;
+    font-size: 1.2rem;
+    font-weight: 700;
+    border: 1px solid #444;
+}
+
+button{
+    padding: 10px 25px;
+    height: 45px;
+    font-weight: 600;
+    background-color: gray;
+    color: black;
+    border: 2px solid black;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+button:hover{
+    background-color: blue;
+    color: white;
+    cursor: pointer;
+    transform: translateY(-2px);
+    transition: 0.2s;
+}
+button:active{
+    transform: translateY(0);
+}
+
+li{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #252545;
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid #333555;
+    border-radius: 8px;
+    color: white;
+    font-weight: 500;
+    max-width: 500px;
+}
+li button{
+    background-color: transparent;
+    color: #ff4d4d;
+    border: 1px solid #ff4d4d;
+    padding: 5px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 12px;
+    transition: 0.3s;
+}
+li button:hover{
+    background-color: #ff4d4d;
+    color: white;
+}
 
